@@ -29,10 +29,10 @@ After two decades in global manufacturing and business operations, I build **det
 
 - **[`deterministic-agent-gates`](https://github.com/Fidevora/deterministic-agent-gates)** — LLM for judgment, pure-Python gates for truth: 3 production Agent Skills (Independent Review, Legacy Maintenance, Web Visual Audit) backed by 13 deterministic CLI verification scripts & full offline test suites
 - **[`handbooks-zh`](https://github.com/Fidevora/handbooks-zh)** — 从 0 到顶尖 · 中文 AI 与研发工具实战手册合集（GitHub / ChatGPT / Claude / Gemini / Cursor 五册，含基础卷与进阶卷）
-- **[`github-handbook-zh`](https://github.com/Fidevora/github-handbook-zh)** — 中文 GitHub / Git 体系化使用手册
-- **[`cursor-zh-full`](https://github.com/Fidevora/cursor-zh-full)** — Cursor macOS 简体中文完整汉化补丁、词库与自动校验工具
-- **[`musclewiki-cn`](https://github.com/Fidevora/musclewiki-cn)** — 肌力图谱 · 中文健身动作百科（H5 与微信小程序双端）
+- **[`github-handbook-zh`](https://github.com/Fidevora/github-handbook-zh)** — 中文 GitHub / Git 体系化使用手册（7.6 万字，基础卷 + 进阶卷）
 - **[`wechat-kernel-probe`](https://github.com/Fidevora/wechat-kernel-probe)** — 单文件零依赖探针页：检测微信内置浏览器内核对现代 Web 特性的真实支持
+- **[`shanghan-jingui-ji`](https://github.com/Fidevora/shanghan-jingui-ji)** — 伤寒金匮集 · 以《伤寒论》《金匮要略》为根基的公开只读古籍文献校勘站
+- **[`musclewiki-cn`](https://github.com/Fidevora/musclewiki-cn)** — 肌力图谱 · 中文健身动作百科（15 个肌群、104 个训练动作，H5 与微信小程序双端）
 
 *Next in the open-source pipeline: Digital Publishing & Editorial Pipeline (`ebook` / `editorial` / `anti-ai-taste`) and Obsidian Memory Architecture suites.*
 
