@@ -27,13 +27,14 @@ After two decades in global manufacturing and business operations, I build **det
 
 ### Selected Public Works · 精选公开项目
 
+- **[`deterministic-agent-gates`](https://github.com/Fidevora/deterministic-agent-gates)** — LLM for judgment, pure-Python gates for truth: 3 production Agent Skills (Independent Review, Legacy Maintenance, Web Visual Audit) backed by 13 deterministic CLI verification scripts & full offline test suites
 - **[`handbooks-zh`](https://github.com/Fidevora/handbooks-zh)** — 从 0 到顶尖 · 中文 AI 与研发工具实战手册合集（GitHub / ChatGPT / Claude / Gemini / Cursor 五册，含基础卷与进阶卷）
 - **[`github-handbook-zh`](https://github.com/Fidevora/github-handbook-zh)** — 中文 GitHub / Git 体系化使用手册
 - **[`cursor-zh-full`](https://github.com/Fidevora/cursor-zh-full)** — Cursor macOS 简体中文完整汉化补丁、词库与自动校验工具
 - **[`musclewiki-cn`](https://github.com/Fidevora/musclewiki-cn)** — 肌力图谱 · 中文健身动作百科（H5 与微信小程序双端）
 - **[`wechat-kernel-probe`](https://github.com/Fidevora/wechat-kernel-probe)** — 单文件零依赖探针页：检测微信内置浏览器内核对现代 Web 特性的真实支持
 
-*Upcoming open-source releases: selected deterministic Agent Skill suites (Digital Publishing, Independent Code/Decision Audit, and Obsidian Memory) are currently being decoupled and prepared for public release.*
+*Next in the open-source pipeline: Digital Publishing & Editorial Pipeline (`ebook` / `editorial` / `anti-ai-taste`) and Obsidian Memory Architecture suites.*
 
 ---
 
